@@ -92,3 +92,12 @@ try {
 } catch (e) {
   console.log(e.message);
 }
+
+//error handler
+
+try {
+  const parseVal = parseJSON('{"name1":"ammu",age:34}');
+  console.log(parseVal);
+} catch (e) {
+  console.log(e.message);
+}
