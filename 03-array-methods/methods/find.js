@@ -43,3 +43,9 @@ let employeeNewObject = [
     age: 45,
   },
 ];
+
+const newFilter = employeeNewObject.filter((x) => {
+  return x.age === 23;
+});
+
+console.log("newFilter", newFilter);
