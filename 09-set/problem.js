@@ -5,3 +5,10 @@ setData.add(nums[i])
 }
 
 console.log(setData)
+
+let setDataNew = new Set();
+for(let i=0;i<nums.length;i++){
+setDataNew.add(nums[i])
+}
+
+console.log(setDataNew)
