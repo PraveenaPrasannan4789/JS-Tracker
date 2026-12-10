@@ -101,3 +101,11 @@ try {
 } catch (e) {
   console.log(e.message);
 }
+
+//another example
+try {
+  const parseVal2 = parseJSON('{"name1":"ammu",age:34}');
+  console.log(parseVal2);
+} catch (e) {
+  console.log(e.message);
+}
